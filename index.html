@@ -78,8 +78,7 @@
     width: 33%; display: -webkit-flex; display: flex;
     -webkit-flex-direction: column; flex-direction: column;
   }
-  .cal-card { height: 50%; margin-bottom: 12px; }
-  .shop-card { height: 50%; }
+  .cal-card { height: 100%; }
 
   .w-photos { width: 35%; padding: 0; position: relative; background: #0f172a; }
   .w-right { width: 32%; display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; }
@@ -108,19 +107,19 @@
   .list-scroll { overflow-y: auto; -webkit-flex: 1; flex: 1; }
   .cal-item {
     background: #0f172a; border-left: 4px solid #38bdf8;
-    padding: 6px 10px; border-radius: 8px; margin-bottom: 6px;
+    padding: 8px 11px; border-radius: 8px; margin-bottom: 7px;
   }
   .cal-item.tomorrow { border-left-color: #a78bfa; }
   .cal-item.upcoming { border-left-color: #34d399; }
   .cal-time { font-size: 12px; color: #94a3b8; font-weight: 600; }
-  .cal-title { font-size: 15px; color: #f8fafc; margin-top: 1px; }
+  .cal-title { font-size: 15px; color: #f8fafc; margin-top: 2px; }
 
   /* Calendar Controls: Range Slider & Full Month View */
   .cal-controls {
     display: -webkit-flex; display: flex;
     -webkit-align-items: center; align-items: center;
-    gap: 8px; margin-bottom: 8px;
-    background: #0f172a; padding: 5px 9px; border-radius: 8px;
+    gap: 8px; margin-bottom: 10px;
+    background: #0f172a; padding: 6px 10px; border-radius: 8px;
   }
   #cal-range-slider {
     -webkit-flex: 1; flex: 1; height: 6px; border-radius: 4px;
@@ -128,11 +127,11 @@
   }
   #cal-range-slider::-webkit-slider-thumb {
     -webkit-appearance: none; appearance: none;
-    width: 16px; height: 16px; border-radius: 50%;
+    width: 18px; height: 18px; border-radius: 50%;
     background: #38bdf8; cursor: pointer;
   }
   .cal-range-tag {
-    font-size: 11px; font-weight: 700; color: #38bdf8; min-width: 48px; text-align: right;
+    font-size: 12px; font-weight: 700; color: #38bdf8; min-width: 52px; text-align: right;
   }
   .month-nav {
     display: none; -webkit-flex: 1; flex: 1;
@@ -140,18 +139,18 @@
     -webkit-justify-content: space-between; justify-content: space-between;
   }
   .month-label {
-    font-size: 12px; font-weight: 700; color: #f8fafc;
+    font-size: 13px; font-weight: 700; color: #f8fafc;
   }
   .month-grid {
-    display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px;
+    display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px;
     text-align: center;
   }
   .m-dow {
-    font-size: 10px; font-weight: 700; color: #64748b; padding-bottom: 2px;
+    font-size: 11px; font-weight: 700; color: #64748b; padding-bottom: 3px;
   }
   .m-cell {
-    background: #0f172a; border-radius: 5px; padding: 3px 1px;
-    font-size: 11px; color: #cbd5e1; position: relative; min-height: 24px;
+    background: #0f172a; border-radius: 6px; padding: 6px 2px;
+    font-size: 13px; color: #cbd5e1; position: relative; min-height: 36px;
     border: 1px solid transparent; cursor: pointer;
   }
   .m-cell.empty {
@@ -167,52 +166,29 @@
     border-color: #fbbf24; background: rgba(251, 191, 36, 0.18);
   }
   .m-dot {
-    display: block; width: 4px; height: 4px; border-radius: 50%;
-    background: #34d399; margin: 1px auto 0 auto;
+    display: block; width: 5px; height: 5px; border-radius: 50%;
+    background: #34d399; margin: 3px auto 0 auto;
   }
   .month-detail {
-    margin-top: 6px; font-size: 12px; color: #cbd5e1;
-    background: #0f172a; border-radius: 6px; padding: 5px 8px;
+    margin-top: 10px; font-size: 13px; color: #cbd5e1;
+    background: #0f172a; border-radius: 8px; padding: 8px 10px;
+    line-height: 1.45;
   }
 
-  /* Shopping List Card */
-  .shop-actions-inline {
-    display: -webkit-inline-flex; display: inline-flex; gap: 6px;
-  }
   .mini-btn {
     background: #0f172a; color: #cbd5e1; border: 1px solid #475569;
-    border-radius: 6px; padding: 2px 7px; font-size: 11px; font-weight: 700;
+    border-radius: 6px; padding: 3px 8px; font-size: 11px; font-weight: 700;
     text-transform: none; letter-spacing: 0; cursor: pointer;
   }
   .mini-btn.active {
     background: #38bdf8; color: #0f172a; border-color: #38bdf8;
   }
-  .shop-form {
-    display: -webkit-flex; display: flex; gap: 6px; margin-bottom: 8px;
-  }
-  #shop-input {
-    -webkit-flex: 1; flex: 1; min-width: 0;
-    background: #0f172a; color: #f8fafc; border: 1px solid #334155;
-    border-radius: 8px; padding: 7px 10px; font-size: 14px; outline: none;
-  }
-  #shop-input:focus { border-color: #38bdf8; }
-  #shop-add-btn {
-    background: #38bdf8; color: #0f172a; border: none;
-    border-radius: 8px; padding: 0 12px; font-size: 13px; font-weight: 800;
-  }
-  .shop-item {
-    display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center;
-    background: #0f172a; border-radius: 8px; padding: 6px 9px; margin-bottom: 5px;
-    font-size: 14px;
-  }
-  .shop-item.done .shop-text {
-    text-decoration: line-through; color: #64748b;
-  }
-  .shop-text {
-    -webkit-flex: 1; flex: 1; margin-left: 8px; color: #f8fafc; word-break: break-word;
-  }
-  .shop-del {
-    background: none; border: none; color: #94a3b8; font-size: 14px; font-weight: 700; padding: 0 4px;
+  .spotify-shortcut-btn {
+    background: #1db954; color: #090d16; border: none;
+    border-radius: 6px; padding: 3px 9px; font-size: 11px; font-weight: 800;
+    text-transform: none; letter-spacing: 0.2px; cursor: pointer;
+    text-decoration: none; display: -webkit-inline-flex; display: inline-flex;
+    -webkit-align-items: center; align-items: center; gap: 4px;
   }
 
   /* Center Photo Frame */
@@ -350,21 +326,6 @@
         </div>
         <div class="list-scroll" id="cal-list">Loading events...</div>
       </div>
-
-      <div class="card shop-card">
-        <h2>
-          <span>Shopping List</span>
-          <span class="shop-actions-inline">
-            <button type="button" class="mini-btn" id="shop-copy-btn" onclick="copyShoppingList()">Copy</button>
-            <button type="button" class="mini-btn" onclick="clearDoneItems()">Clear Done</button>
-          </span>
-        </h2>
-        <form class="shop-form" onsubmit="addShoppingItem(event)">
-          <input type="text" id="shop-input" placeholder="Type item (e.g. Milk, Eggs)..." autocomplete="off">
-          <button type="submit" id="shop-add-btn">Add</button>
-        </form>
-        <div class="list-scroll" id="shop-list"></div>
-      </div>
     </div>
 
     <div class="card mr w-photos" onclick="nextPhoto()">
@@ -381,7 +342,10 @@
         <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLaN2dHv3nARU&rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
       </div>
       <div class="card radio-card">
-        <h2>UK Radio Player</h2>
+        <h2>
+          <span>UK Radio Player</span>
+          <button type="button" class="spotify-shortcut-btn" onclick="openSpotifyApp()">▶ Open Spotify</button>
+        </h2>
         <div class="radio-grid" id="radio-grid"></div>
         <div class="vol-row">
           <span class="vol-label" id="vol-label">VOL 80%</span>
@@ -471,6 +435,14 @@ if (sliderInit) {
   sliderInit.value = calRangeDays;
   document.getElementById("cal-range-label").innerHTML = calRangeDays + " days";
   document.getElementById("cal-heading").innerHTML = "Calendar (" + calRangeDays + " Days)";
+}
+
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
 }
 
 function parseIcalDate(str) {
@@ -676,110 +648,6 @@ function fetchCalendar() {
 fetchCalendar();
 setInterval(fetchCalendar, 300000);
 
-// 3B. INTERACTIVE SHOPPING LIST
-var SHOP_STORAGE_KEY = "family_dashboard_shopping_v1";
-var shoppingItems = [];
-
-function loadShoppingItems() {
-  try {
-    var raw = localStorage.getItem(SHOP_STORAGE_KEY);
-    shoppingItems = raw ? JSON.parse(raw) : [];
-    if (!Array.isArray(shoppingItems)) shoppingItems = [];
-  } catch (e) {
-    shoppingItems = [];
-  }
-  renderShoppingList();
-}
-
-function saveShoppingItems() {
-  try {
-    localStorage.setItem(SHOP_STORAGE_KEY, JSON.stringify(shoppingItems));
-  } catch (e) {}
-}
-
-function escapeHtml(str) {
-  return String(str)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
-}
-
-function renderShoppingList() {
-  var listEl = document.getElementById("shop-list");
-  if (!listEl) return;
-  if (shoppingItems.length === 0) {
-    listEl.innerHTML = '<div style="color:#64748b;font-size:13px;padding-top:2px;">Type an item above to start your list.</div>';
-    return;
-  }
-  var html = "";
-  for (var i = 0; i < shoppingItems.length; i++) {
-    var item = shoppingItems[i];
-    html += '<div class="shop-item' + (item.done ? ' done' : '') + '">' +
-            '<input type="checkbox" ' + (item.done ? 'checked' : '') + ' onchange="toggleShoppingItem(' + i + ')">' +
-            '<span class="shop-text" onclick="toggleShoppingItem(' + i + ')">' + escapeHtml(item.text) + '</span>' +
-            '<button type="button" class="shop-del" onclick="deleteShoppingItem(' + i + ')" title="Remove">✕</button>' +
-            '</div>';
-  }
-  listEl.innerHTML = html;
-}
-
-function addShoppingItem(e) {
-  if (e && e.preventDefault) e.preventDefault();
-  var input = document.getElementById("shop-input");
-  if (!input) return;
-  var val = input.value.trim();
-  if (!val) return;
-  shoppingItems.unshift({ text: val, done: false });
-  input.value = "";
-  saveShoppingItems();
-  renderShoppingList();
-}
-
-function toggleShoppingItem(idx) {
-  if (!shoppingItems[idx]) return;
-  shoppingItems[idx].done = !shoppingItems[idx].done;
-  saveShoppingItems();
-  renderShoppingList();
-}
-
-function deleteShoppingItem(idx) {
-  if (!shoppingItems[idx]) return;
-  shoppingItems.splice(idx, 1);
-  saveShoppingItems();
-  renderShoppingList();
-}
-
-function clearDoneItems() {
-  shoppingItems = shoppingItems.filter(function(item) { return !item.done; });
-  saveShoppingItems();
-  renderShoppingList();
-}
-
-function copyShoppingList() {
-  var activeLines = shoppingItems
-    .filter(function(item) { return !item.done; })
-    .map(function(item) { return "• " + item.text; });
-  var textToCopy = activeLines.length > 0 ? activeLines.join("\n") : "";
-  var btn = document.getElementById("shop-copy-btn");
-  if (!textToCopy) {
-    if (btn) {
-      btn.innerHTML = "Empty";
-      setTimeout(function() { btn.innerHTML = "Copy"; }, 1200);
-    }
-    return;
-  }
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(textToCopy).then(function() {
-      if (btn) {
-        btn.innerHTML = "Copied!";
-        setTimeout(function() { btn.innerHTML = "Copy"; }, 1500);
-      }
-    }).catch(function() {});
-  }
-}
-loadShoppingItems();
-
 // 4. SHARED ALBUM SLIDESHOW
 var photoList = [];
 var photoIdx = 0;
@@ -856,7 +724,7 @@ fetchPhotos();
 setInterval(nextPhoto, 15000);
 setInterval(fetchPhotos, 1800000);
 
-// 5. ALL-INLINE UK RADIO PLAYER
+// 5. ALL-INLINE UK RADIO PLAYER + SPOTIFY APP SHORTCUT
 var stations = [
   { name: "Capital FM",   cls: "st-capital",  url: "https://media-ice.musicradio.com/CapitalMP3" },
   { name: "Capital XTRA", cls: "st-xtra",     url: "https://media-ice.musicradio.com/CapitalXTRANationalMP3" },
@@ -884,6 +752,25 @@ function stopStream() {
   audioEl.pause();
   audioEl.removeAttribute("src");
   audioEl.load();
+}
+
+function openSpotifyApp() {
+  if (currentStation !== -1) {
+    stopStream();
+    currentStation = -1;
+    renderRadio();
+  }
+  document.getElementById("radio-status").innerHTML = "Opening Spotify...";
+  var opened = false;
+  var onBlur = function() { opened = true; };
+  window.addEventListener("blur", onBlur, { once: true });
+  window.location.href = "spotify:";
+  setTimeout(function() {
+    window.removeEventListener("blur", onBlur);
+    if (!opened && !document.hidden) {
+      window.open("https://open.spotify.com", "_blank");
+    }
+  }, 900);
 }
 
 audioEl.onerror = function() {
