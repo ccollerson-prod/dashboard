@@ -183,13 +183,6 @@
   .mini-btn.active {
     background: #38bdf8; color: #0f172a; border-color: #38bdf8;
   }
-  .spotify-shortcut-btn {
-    background: #1db954; color: #090d16; border: none;
-    border-radius: 6px; padding: 3px 9px; font-size: 11px; font-weight: 800;
-    text-transform: none; letter-spacing: 0.2px; cursor: pointer;
-    text-decoration: none; display: -webkit-inline-flex; display: inline-flex;
-    -webkit-align-items: center; align-items: center; gap: 4px;
-  }
 
   /* Center Photo Frame */
   .photo-stage {
@@ -216,20 +209,27 @@
     color: #94a3b8; font-size: 16px; text-align: center; width: 85%;
   }
 
-  /* Right Column: YouTube + Radio */
+  /* Right Column: YouTube + Spotify App Button + Radio */
   .spotify-card {
-    height: 41%; margin-bottom: 14px; padding: 0;
+    height: 36%; margin-bottom: 12px; padding: 0;
     background: #090d16; border-radius: 16px; overflow: hidden;
   }
   .spotify-card iframe {
     width: 100%; height: 100%; border: 0; border-radius: 16px;
   }
 
-  .radio-card { height: 59%; }
+  .radio-card { height: 64%; }
+  .spotify-wide-btn {
+    -webkit-appearance: none; appearance: none;
+    width: 100%; padding: 10px 12px; margin-bottom: 7px;
+    background: #1db954; color: #090d16; border: none;
+    border-radius: 10px; font-size: 16px; font-weight: 800;
+    letter-spacing: 0.4px; cursor: pointer; text-align: center;
+  }
   .radio-grid { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; }
   .radio-btn {
     -webkit-appearance: none; appearance: none;
-    width: 48%; margin: 1%; padding: 9px 6px;
+    width: 48%; margin: 1%; padding: 8px 6px;
     border-width: 2px; border-style: solid;
     border-radius: 10px; font-size: 14px; font-weight: 700; text-align: center;
     letter-spacing: 0.3px; opacity: 0.92;
@@ -342,10 +342,8 @@
         <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLaN2dHv3nARU&rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
       </div>
       <div class="card radio-card">
-        <h2>
-          <span>UK Radio Player</span>
-          <button type="button" class="spotify-shortcut-btn" onclick="openSpotifyApp()">▶ Open Spotify</button>
-        </h2>
+        <h2>UK Radio Player</h2>
+        <button type="button" class="spotify-wide-btn" onclick="openSpotifyApp()">▶ Open Spotify App</button>
         <div class="radio-grid" id="radio-grid"></div>
         <div class="vol-row">
           <span class="vol-label" id="vol-label">VOL 80%</span>
